@@ -42,13 +42,15 @@ Beyond technical definitions, this module emphasized the critical "soft" skills 
 ---
 
 ## 📊 Architecture / Workflow Diagram
+
 ```mermaid
 graph TD
-    A[Identify Assets & Attack Surface] --> B(Assess Risk: Probability x Impact)
-    B --> C{Risk Treatment Strategy}
-    C -->|Avoid| D[Eliminate the activity/asset]
-    C -->|Mitigate| E[Implement security controls / IaC policies]
-    C -->|Transfer| F[Cyber insurance / Third-party SLA]
-    C -->|Accept| G[Document business justification & monitor]
-    E --> H[Continuous Monitoring & Framework Alignment]
+    A[Identify Assets] --> B[Assess Risk]
+    B --> C{Risk Treatment}
+    C -->|Avoid| D[Eliminate Activity]
+    C -->|Mitigate| E[Implement Controls]
+    C -->|Transfer| F[Cyber Insurance]
+    C -->|Accept| G[Document and Monitor]
+    E --> H[Continuous Monitoring]
     G --> H
+```
