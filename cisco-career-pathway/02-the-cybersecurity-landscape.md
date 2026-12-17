@@ -42,9 +42,9 @@ Beyond technical definitions, this module emphasized the critical "soft" skills 
 ---
 
 ## 📊 Architecture / Workflow Diagram
-
 ```mermaid
 graph TD
+    subgraph Risk Management Workflow
     A[Identify Assets] --> B[Assess Risk]
     B --> C{Risk Treatment}
     C -->|Avoid| D[Eliminate Activity]
@@ -53,4 +53,7 @@ graph TD
     C -->|Accept| G[Document and Monitor]
     E --> H[Continuous Monitoring]
     G --> H
-```
+    end
+
+    style C fill:#1f6feb,stroke:#58a6ff,color:#ffffff
+    style H fill:#238636,stroke:#2ea043,color:#ffffff
