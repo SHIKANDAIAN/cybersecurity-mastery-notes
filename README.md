@@ -1,5 +1,3 @@
-# cybersecurity-mastery-notes
-Structured notes, cheat sheets, and practical applications from my cybersecurity, SOC, and cloud security learning journey
 # 🛡️ Cybersecurity Mastery Notes & Playbook
 
 > *"To secure the cloud, you must first master the fundamentals."*
