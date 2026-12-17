@@ -14,8 +14,8 @@ My current focus is bridging hands-on SOC/Defensive experience with modern DevSe
 
 ### 🟢 Phase 1: Threat Context & Foundation
 - [x] **01. Introduction to Cybersecurity** (6h) ✅ *[View Badge](https://www.credly.com/badges/80d45764-bf56-47b8-9352-1d4c2caeba59/public_url)*
-- [ ] **02. The Cybersecurity Landscape** (3h) 🔄 *Up Next*
-- [ ] **03. Understanding Threats and Attacks** (4h)
+- [x] **02. The Cybersecurity Landscape** (3h) ✅ **Badge** N/A (Knowledge-focused module)
+- [ ] **03. Understanding Threats and Attacks** (4h)🔄 *Up Next*
 
 ### 🟡 Phase 2: Core Defensive Infrastructure
 - [ ] **04. Network Defense** (27h) 
